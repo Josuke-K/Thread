@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="101first_thread/101first_thread.vcxproj" />
+  <Project Path="102thread_detach/102thread_detach.vcxproj" />
+</Solution>
